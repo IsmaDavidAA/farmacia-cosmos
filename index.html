@@ -13,7 +13,7 @@
   <meta property="og:image" content="https://ismadavidaa.github.io/farmacia-cosmos/assets/fachada.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;500;600;700&family=Yeseva+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -64,13 +64,9 @@
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="#inicio">
-      <span>Farmacia</span>
-      Cosmos
-    </a>
+    <a class="brand" href="#inicio">Farmacia Cosmos</a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
     <nav id="menu">
-      <a href="#local">El local</a>
       <a href="#horario">Horario</a>
       <a href="#donde">Dónde</a>
       <a class="btn" href="tel:+59144257366">Llamar</a>
@@ -79,36 +75,19 @@
 
   <main id="inicio">
     <section class="hero">
-      <img src="assets/fachada.jpg" alt="Fachada con los letreros de madera Farmacia y Cosmos, sobre cortinas azules y pared amarilla.">
-    </section>
-
-    <section class="sheet">
-      <div>
-        <p class="kicker">Cochabamba</p>
-        <h1>Cosmos</h1>
-        <p class="lead">Farmacia de esta esquina. La ficha la ubica con el código JR4R+CX4 y el teléfono 4 4257366.</p>
-        <p class="status" data-status>Consultando el horario…</p>
-        <p class="facts"><span>4,3</span> · 41 reseñas · Farmacia</p>
+      <img src="assets/fachada.jpg" width="1280" height="720" alt="Letreros de madera que dicen Farmacia y Cosmos, sobre cortinas azules y una pared amarilla.">
+      <div class="hero-bar">
+        <div>
+          <h1>Farmacia Cosmos</h1>
+          <p class="status" data-status>Consultando el horario…</p>
+        </div>
+        <a class="btn" href="tel:+59144257366">Llamar al 4 4257366</a>
       </div>
-      <div class="sheet-side">
-        <p class="phone"><a href="tel:+59144257366">4 4257366</a></p>
-        <a class="btn" href="tel:+59144257366">Llamar</a>
-      </div>
-    </section>
-
-    <section class="signs" id="local">
-      <figure>
-        <img src="assets/farmacia.jpg" alt="Letrero tallado que dice Farmacia, sobre la cortina azul.">
-        <figcaption>Farmacia</figcaption>
-      </figure>
-      <figure>
-        <img src="assets/cosmos.jpg" alt="Letrero tallado que dice Cosmos, sobre la cortina azul y la pared amarilla.">
-        <figcaption>Cosmos</figcaption>
-      </figure>
     </section>
 
     <section class="hours" id="horario">
       <h2>Horario</h2>
+      <p class="note">4,3 en 41 reseñas de Google. El local está en el código JR4R+CX4, Cochabamba.</p>
       <ol>
         <li data-days="1,2,3,4,5">
           <span>Lunes a viernes</span>
@@ -127,18 +106,18 @@
 
     <section class="where" id="donde">
       <div>
-        <h2>JR4R+CX4</h2>
-        <p>Cochabamba. Ese código abre el pin de la ficha.</p>
+        <h2>Cómo llegar</h2>
+        <p>El pin de la ficha abre en JR4R+CX4, Cochabamba.</p>
         <p class="phone"><a href="tel:+59144257366">4 4257366</a></p>
-        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=-17.3939917,-66.1575494">Cómo llegar</a>
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=-17.3939917,-66.1575494">Abrir el mapa</a>
       </div>
       <iframe title="Mapa de Farmacia Cosmos" src="https://maps.google.com/maps?q=-17.3939917,-66.1575494&amp;z=17&amp;output=embed" loading="lazy"></iframe>
     </section>
   </main>
 
   <footer>
-    <p>Farmacia Cosmos · JR4R+CX4, Cochabamba</p>
-    <p>Las fotos son de la ficha pública de Google.</p>
+    <p>Farmacia Cosmos, Cochabamba</p>
+    <p>La foto es de la ficha pública de Google.</p>
   </footer>
 
   <a class="call-float" href="tel:+59144257366">Llamar</a>
